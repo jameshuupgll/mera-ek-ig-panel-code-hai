@@ -3,6 +3,31 @@
   "name": "mera ek ig panel code hai",
   "createdAt": "2026-12-02T07:06:31.094Z",
   "filename": "a3abd720-4d97-42c5-8d5e-62f8ba2dc25a.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "f056031f-2eeb-4dea-b09c-ab323be859a3",
+      "role": "user",
+      "content": "mera ek ig panel code hai usme selector or namechanger shi Krna hai kr doge",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T07:07:25.245Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "c3562a4e-a435-4a4a-81ca-bb928ebe6d51",
+      "role": "agent",
+      "content": "Haan bilkul, main check karke theek karne mein help kar sakta hoon! \n\nAbhi workspace mein koi code file nahi dikh rahi hai. Please apna code yahan paste ya upload kar dein, aur ye bhi bata dein ki **selector** aur **namechanger** mein exact kya problem aa rahi hai (jaise koi error message, UI issue, ya expected behavior).",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "f056031f-2eeb-4dea-b09c-ab323be859a3",
+      "created_at": "2026-12-02T07:07:44.493Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
