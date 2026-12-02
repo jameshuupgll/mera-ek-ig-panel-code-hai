@@ -76,6 +76,18 @@
       "created_at": "2026-12-02T07:15:32.915Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "a30a69ac-9549-4de3-9ca2-055666e5fc3d",
+      "role": "user",
+      "content": "I attached an image: .antigravity/uploads/photo-1796195809-0d170d1e.jpg.\n\nisme ek toh yeh notte wala system hatana hai selector or feature add kro jo panel se attack chl jaye and name changer bhi yeh error aa rha tha is code me",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T07:16:51.866Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
