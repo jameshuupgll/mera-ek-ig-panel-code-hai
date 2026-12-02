@@ -40,6 +40,18 @@
       "created_at": "2026-12-02T07:12:20.693Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "09fbd111-7dc8-464f-9b0e-cf59aadd63eb",
+      "role": "agent",
+      "content": "Abhi is workspace me sirf `.gitignore` file hai — aapki IG panel ki files abhi yahan nahi aayi hain. Aap mujhe files in tareekon se bhej sakte hain:\n\n1. **GitHub Repo me upload karein (Sabse aasaan):**\n   Aapka yeh project `jameshuupgll/mera-ek-ig-panel-code-hai` GitHub repository se connected hai. Aap GitHub par jaakar apni saari files (ya folder) us repo me upload/push kar dein, aur phir mujhe batayein (ya repo ka sync hone ke baad continue karein).\n2. **Code directly chat me paste karein:**\n   Agar kuch hi files hain (jaise `index.html`, `style.css`, `app.js`, PHP/Python files, etc.), to har file ka naam aur uska code yahin chat me paste kar dein. Main unhe yahan save kar dunga aur wo automatically aapke GitHub repo me save ho jayengi.\n3. **Chat me file/zip attach karein (agar option dikh raha ho):**\n   Agar aapke chat input me file/image attach karne ka option hai, to aap files wahan se bhi bhej sakte hain.\n4. **Public link share karein:**\n   Agar aapka code kisi public GitHub repo ya link par already hai, to uska link bhej dein.\n\nAap kis tareeke se bhejna chahenge? Agar kam files hain to pehli file ka naam aur code yahin paste kar sakte hain.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "62611a2f-642c-4580-a365-9d84c4386ef3",
+      "created_at": "2026-12-02T07:12:42.671Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
